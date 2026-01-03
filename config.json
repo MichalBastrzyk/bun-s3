@@ -1,0 +1,7 @@
+{
+  "port": 9000,
+  "dataPath": "./data",
+  "credentials": {
+    "minioadmin": "minioadmin"
+  }
+}
